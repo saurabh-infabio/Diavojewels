@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #1C1C1C;
+    font-family: 'Montserrat', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #EDE5D8;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #B8963E;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  .luxury-border {
+    border: 1px solid rgba(184, 150, 62, 0.3);
+  }
+
+  .gold-text {
+    color: #B8963E;
+  }
+
+  .section-pad {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+
+  /* Gold outline button */
+  .btn-gold {
+    @apply px-8 py-3 rounded-full border border-gold text-gold font-sans font-medium tracking-widest text-xs uppercase transition-all duration-500 relative overflow-hidden;
+  }
+
+  .btn-gold::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(184,150,62,0.12), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+  }
+
+  .btn-gold:hover::before {
+    transform: translateX(100%);
+  }
+
+  .btn-gold:hover {
+    background: rgba(184, 150, 62, 0.07);
+    box-shadow: 0 0 24px rgba(184, 150, 62, 0.18);
+  }
+
+  /* Gold filled button */
+  .btn-gold-filled {
+    @apply px-8 py-3 rounded-full bg-gold text-white font-sans font-medium tracking-widest text-xs uppercase transition-all duration-500;
+  }
+
+  .btn-gold-filled:hover {
+    background: #D4AF6A;
+    box-shadow: 0 0 32px rgba(184, 150, 62, 0.35);
+  }
+
+  /* Light luxury card */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(184, 150, 62, 0.18);
+    border-radius: 1rem;
+    box-shadow: 0 4px 24px rgba(184, 150, 62, 0.06), 0 1px 4px rgba(0,0,0,0.04);
+  }
+
+  /* Image placeholder — warm cream */
+  .img-placeholder {
+    background: linear-gradient(135deg, #EDE5D8 0%, #E8DFD0 50%, #E2D8C8 100%);
+    border: 1px solid rgba(184, 150, 62, 0.22);
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .img-placeholder::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(184,150,62,0.08) 0%, transparent 70%);
+  }
+
+  .img-placeholder-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(184, 150, 62, 0.6);
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+}
