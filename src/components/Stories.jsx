@@ -4,7 +4,7 @@ import FadeUp from './FadeUp'
 // ✅ Import your images here:
 import story1 from '../assets/images/proposeimg.png'
 import story2 from '../assets/images/familyimg.png'
-import story3 from '../assets/images/jewelaryshop.png'
+import story3 from '../assets/images/jewelaryshop1.png'
 import story4 from '../assets/images/coins.png'
 
 const stories = [

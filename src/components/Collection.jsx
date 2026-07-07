@@ -3,10 +3,10 @@ import FadeUp from './FadeUp'
 
 // ✅ Import your images here:
 import rings from '../assets/images/dimandRingMen.png'
-import bracelets from '../assets/images/breslate.png'
-import chains from '../assets/images/chains.png'
-import pendants from '../assets/images/pandents.png'
-import earrings from '../assets/images/earing.png'
+import bracelets from '../assets/images/breslate1.png'
+import chains from '../assets/images/chains1.png'
+import pendants from '../assets/images/pandents1.png'
+import earrings from '../assets/images/earing1.png'
 
 const categories = [
   { name: 'Diamond Rings', desc: 'Symbols of power and commitment',    img: rings, file: 'collection-rings.jpg' },

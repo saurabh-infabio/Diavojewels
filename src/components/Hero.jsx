@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import FadeUp from './FadeUp'
-import heroImg from '../assets/images/hero-img.png'
+import heroImg from '../assets/images/heroImage.png'
 
 
 export default function Hero() {
@@ -83,7 +83,7 @@ export default function Hero() {
             className="rounded-2xl overflow-hidden shadow-[0_32px_80px_rgba(184,150,62,0.15),0_8px_32px_rgba(0,0,0,0.08)]"
           >
             {heroImg ? (
-              <img src={heroImg} alt="Hero" className="w-full aspect-[6/8] object-cover" />
+              <img src={heroImg} alt="Hero" className="w-full aspect-[3/4] object-cover" />
             ) : (
               <div className="w-full aspect-video bg-[#EDE5D8] flex items-center justify-center text-gold/50 text-xs tracking-widest uppercase">
                 
