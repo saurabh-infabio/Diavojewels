@@ -22,6 +22,7 @@ export default {
       },
       backgroundImage: {
         'luxury-radial': 'radial-gradient(ellipse at 60% 40%, rgba(184,150,62,0.12) 0%, transparent 70%)',
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
       },
     },
   },

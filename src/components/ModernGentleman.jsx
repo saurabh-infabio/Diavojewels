@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion'
 import FadeUp from './FadeUp'
-import Visionary from '../assets/images/purposeimg.png'
+import Visionary from '../assets/images/purposeimg1.png'
 import connoisseur from '../assets/images/gentalman22.png'
 import romantic from '../assets/images/gentalman4.png'
-import achiever from '../assets/images/gentalman44.png'
+import achiever from '../assets/images/gentalman444.png'
 import individualist from '../assets/images/gentalman5.png'
 
 // ✅ Import your images here:
